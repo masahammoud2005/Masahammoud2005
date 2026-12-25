@@ -16,4 +16,4 @@ focused on mobile and front-end development, with back-end experience in C# and 
 - **Hospital Storage Management System** (company project, private code): contributed to the React front end and C# back end.
 
 ## Contact
-[LinkedIn](https://www.linkedin.com/in/masa-hammoud-a0b3a7420) · masahammoud05@gmail.com
+[LinkedIn](https://www.linkedin.com/in/masa-hammoud-a0b3a7420) · masahammoud05@gmail.com · masahammoud2005@gmail.com
