@@ -11,7 +11,7 @@ focused on mobile and front-end development, with back-end experience in C# and 
 
 ## Projects
 - **Vroom** (university team project): ride-hailing platform with rider and driver mobile apps built in React Native.
-- **Apartment Booking App** (university team project)
+- **Darak Apartment Booking App** (university team project)
 - **Golf Game** (university team project)
 - **Hospital Storage Management System** (company project, private code): contributed to the React front end and C# back end.
 
