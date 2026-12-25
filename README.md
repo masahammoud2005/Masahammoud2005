@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Masa Hammoud 👋
+Fourth-year IT Engineering student at Damascus University,
+focused on mobile and front-end development, with back-end experience in C# and Python.
 
-<!--
-**masahammoud2005/Masahammoud2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Tech Stack
+- **Mobile:** React Native, Flutter
+- **Web:** React, HTML, CSS, TanStack Query
+- **Backend:** C#
+- **Languages:** JavaScript, Dart, C#, Java, C++, Python 
+- **Tools & libraries:** Zustand, Axios, Cubit, GetX, Dio
 
-Here are some ideas to get you started:
+## Projects
+- **Vroom** (university team project): ride-hailing platform with rider and driver mobile apps built in React Native.
+- **Apartment Booking App** (university team project)
+- **Golf Game** (university team project)
+- **Hospital Storage Management System** (company project, private code): contributed to the React front end and C# back end.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contact
+[LinkedIn](https://www.linkedin.com/in/masa-hammoud-a0b3a7420) · masahammoud05@gmail.com
