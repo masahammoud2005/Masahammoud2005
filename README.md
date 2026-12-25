@@ -5,7 +5,7 @@ focused on mobile and front-end development, with back-end experience in C# and 
 ## Tech Stack
 - **Mobile:** React Native, Flutter
 - **Web:** React, HTML, CSS, TanStack Query
-- **Backend:** C#
+- **Backend:** C#, Python
 - **Languages:** JavaScript, Dart, C#, Java, C++, Python 
 - **Tools & libraries:** Zustand, Axios, Cubit, GetX, Dio
 
